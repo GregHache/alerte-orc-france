@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerte Orc France - Signalement Fantastique</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#8B4513">
+    <link rel="icon" type="image/png" href="icons/orc-logo-192.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=qHUT_vUG4LPzYG9RxlcD35KpntPUHRXzDGkhNuQJKXL1bFSa0ZEKFkAUsAZzQMoXts16lfBJV9QgQBXbScEbNztKFTiUiPrRzTijqaidoOF6Xs13zWfJySzQsIqEamP7SSXKfYC2jxxj3qtZV9CeM-hlmbH6EQvlCea-ydWWSJLGbfpHJMDvGrSrUsp_QkoIm8-8eD5XuA3kF5wFdistzoC3COPMaSc_vUOsaAQoVhoglplZeMllyI5HX1k_0gorodJQr1BFbHn1h43LgbExcJ4peMXMI3fvBggWdvmayqEg4XdvihnJow27xnVGwgq0FX4IR1ui-j_fiVs2LCerFLwcLZFOxIy2smmH8EuT9Xq7GAgjgZvWPIXdXDjKx3wd6unzDEUHF4TRY9iYuVsAGnXfJvGqL9SlPov1Rs99bRwZSxG9QHnPdyGuLX30PZ9UUK2jEDpz_VUQusMYrYm5ZPyNo7PY4bk8k1XA36Ucl_FuYrQIrEL2kamr1vwRjDoPuAa7gM-4e2S-7Dqw74RUH0Idxq-tPTzFsarBov-ze0Gnn6HcUExvkCRojY9XSlFKC4o_trQ58MDuuH3Tj7bhB1YsQ-uML96qiwE1sKBGzM6xQHT-SQijpxWIISJxCPnF7n77wpousoi_ZQXkl_oUR23mhS5xYfBpMRPITLm8JEbCkJHOdg10_8jsFzRp0MQ5PxbqQO5W7pCjKiUaBoP0vyAJeF8XmMzMuWF6Z1FTqnIBu5QM-nG3hHiOozdZrncxhuOj3AZ4Zg2GoJNHW-eS8PN_94Dqg2G49Ai8DnqIYgvLPYrwJNuaWv4vP_TZ0gukPgt0UuNbxMZP-KsN1SmJJzmxp-1DlccliFc1C4Rl5kH337Kgb6D14s9nooLUV74wI6y_hDcd6PtKQlAVyEKl0J68VQl7YbWqgM4BKrII61WKlnvuNlq6gFbUQjsy-cl6s635CbYsofJ0TA2qoknIaocgCdsTd31Xcu3PB6-iGYsvf9AAw0MyUfaTfW1JEMkxw6aq6AfyOc_rtzMsDWh_B-B0NtoRW5a_y6mHfDpVabSVgFX2rjszTMUFrFPiYYyuMMULOqgEVIKOrnNmf4Jvpq5os4MHJY9orut7-92TJFhuZ9T8rrToIn4G4JLPbqjfRV2-8tAPJhJrdy8gqQBTlnpTLLI4DZMyzNAa8DpPnkbSIfxt0exNfHJHYysoHkuKSoawNSm00HdMlLV1qScf6WDYR-eytfBeFNM4KObp6qpBR2ReGhuMa_ibTVE0TCadKF9ul15_R_FJNKhrJNzgOcyu84NPSjs94DKPzx-cLa5lactcJdcbUyXOcIiMFpwshdWcvuIao_YaRK6-kyD40cJu5skY61iXHKI6lQKXkF7r5oWPii63AjG5Pvsr7PfoynlDU5xrA9bn7YlliGiOjFVvu2hAhYDDevnvLZPPTyUTlPvalxbRsOgVNa9_O40LUAJ4K7YHU3W9jexk3sp9SVg9rugaXCm21S1IEdiu3XryhEoZDp8eRelLU94bGxR42MNx-EJX0Yk8dRo74qCxJhDHsGt8AVI_qkeoj68ag1FIlH9RImsZgGuu6HEYfx7qsvtw31AToQM8z-xBn7S5VRSVUptSc5gdUMpGLAwyxkuxQpsVDIGvJ0esJWROwgdmg-dOkc0ojRoaSrTCaLxb3tPIJDwyUZWw-K-X9OlnH26XqNMWRMWiT6ALq9HBk0sLrfDYYEthDvg8P855kz7IKkBQ6d-s73lOMQJNmVgKDvXdzWO7t66w3_8xgkh0GDjT-sk3xEqhKlNDrkbALH5yNre9Z2oIcIVwtZtLQurbRmfwLUls5dd2aFITQoeoIUZi9jWJUsFzAmmU0c2Yk7ThYzQrAGrI66YOOXfQAkeZxmg9rYIg4tiBxb9eNEcW_KiIBG2_jFS7afpiSnh7w6DOm1CyKs2Do8MwevEzWaWOYHFBQ359q7fWggdUotqKW-f-KnCg894U6rj9H7grA53dV64nFV2YciFSVuhVX06l-BknIYDJKNQ0kSovzrFGt8DSlWy_ms8PtcSbjVlo9ByIN7l2C-h2zSAfBlhYAMWDg5utntJrL6E0BtlpyJHixklvkOD43OBfJZtzXy93WkR4xkyJTT7zqhyiy13H6dczUexb6zY8iHAf6HFzwO6uIBhM0MkRY5M5tlNsxOu6HvRXm9dzTj1rMCbMGXINcpuaueq4fIBlpuoa5kmMrYnb1QiZ" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9wcGwtYWktY29kZS1pbnRlcnByZXRlci1maWxlcy5zMy5hbWF6b25hd3MuY29tL3dlYi9kaXJlY3QtZmlsZXMvMTI0ZDQ1YTM0ZGZlZGQ2ODE2ZmIxNzA2ZjFhZGU5NWYvMTUwZjkxYjktMGI0Zi00MTYyLTlkOWUtYzA5N2QyZGRkYTliLzBlYjU0NzMwLmh0bWw_cmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1hdHRhY2htZW50JTNiJTIwZmlsZW5hbWUlM2RpbmRleC5odG1sJTNiJTIwZmlsZW5hbWUlMmElM2RVVEYtOCUyNyUyN2luZGV4Lmh0bWwmQVdTQWNjZXNzS2V5SWQ9QVNJQTJGM0VNRVlFNlFJV1Q0SkomU2lnbmF0dXJlPUp6Mm9PMHdFTXNITk1BRm5nNUtaTFdVRkdicyUzZCZ4LWFtei1zZWN1cml0eS10b2tlbj1JUW9KYjNKcFoybHVYMlZqRUFVYUNYVnpMV1ZoYzNRdE1TSkhNRVVDSUFyTnglMmJJczZiVTcwVSUyZml4WDA5YmlaRVNjMEoxaGRPVXFNdE1MaFd2aDRoQWlFQXoySFFCaHI1anZLMEQlMmY2QmxyZHlrY25TdFBWVU9SekFjTmNBZnVDJTJmRThRcThRUUlUUkFCR2d3Mk9UazNOVE16TURrM01EVWlESyUyZmZDOURMRGNKUSUyZm55RTNpck9CS0hyTExDbG9oQmtZUFh2ZTNodUZQRkE4VVFTSnNBMURDWnJpTmxnRiUyYkJLQmdsUiUyZnZjQ085VDRpUFg5MW14bHdkeFRpRG9sSzFjZU8waDY2a2JxJTJiRW8zU1FtNUJ3RnBjM1ZHVzNTc0pGdzFwNmtjSDB4OXowJTJmJTJmeVdiOHhac1A1emVTOHVlY2lUJTJiS2pKbXRsQUY2eGxidU5mSzFvYm1UWmlRV3c1elBOc29TRHVCR2p4dm0lMmZ1akFkbjdVYjc5QVpEUkdPTmlVRG9GJTJmaWJ4Y2ZUbU90VlJNa25KRGZSaFl6Tm93ZGFtZ0lrTUozbFk4SENhbVlkbUhuV1E2eDVlb1FIUUNHbiUyYm9HVmhZaXBsWTYyZEZPJTJiR0llOFd5ZGE4JTJiUSUyZlZOU2o1VG9FTGpnSUpFNk9EcnYlMmJJYVVjZGdDelBmMWRsMHBWSlp4NGE0UXJZZWd2b2ZvQThmdHlDSGZucWo5VjZLMjB1aHZ3cE93aEpKUzdPVDNNZFBFMG4lMmZubjhzMUVEbm5zQzJCJTJiQVRuMjFrTiUyZnQlMmZCQnVDSzF2cjk5S3hJUkFCV1RTJTJmajZYbnRBNXhLRGtuRVVmbVhpeUlVUVdvZnkyUm5CYnI0WkZ0Y0I4WnVmZzB4eG9PZEdsQjVDeEhpdlRtREUlMmZZU21DZFdERVduZDhQdHJQMTk1c2p3TlBTOGhkcEVkcGloVyUyYkRGUDVLM000UXZwUmVyVlR0anFWJTJiTjRQZ1F1TzR2UGhubzRWalk4VGhpVVlDT2VzbmFpazFsVW5ZV0Vzc3ByNGlGbXQwNnJPOXRYYUlzTWdJRHhGeW9rUSUyZlh3ck5UbjhEJTJmTUpWS0w4VXluSENRR3I3cUVwRDh6ZlZCT21MNEpicnZ0RDBYWk12cURUJTJibzhxdjNGYXJlNVNaTmdEUEVBMjV0QWNnRnF1U3M1SllyTVlPTjZIaVBFNm5BZWExa1lhd2RsYTE5NFhFV2tpNmZDRVJuWVkweXlaNmw5OVB3dG1BVEsydUF5aVVtcll6UHRWcmpuZnBTSnNqSjVsJTJiTFdCV1lXdm9XR1FqTUtDRyUyYmNRR09wb0JOJTJiNFduZVNBVzlZSkVZV0tuNko0cVlMVmR5NnEyUXUwMEVncTJnczlHaEFXJTJiOWhaRzNnODRFQWIlMmZvN0VFa2d5VE5wRTlkQUt3VnVWTENDRWZ3WUZkTm9lMTV2SzRFQlVDcnRtRVlSSEFMSFRoQkUlMmJ2YWl6Q1FtREhpS3BEbWtSd1BjQkxoUVJId0ljSGU2TzVpYm8lMmJuQnFjJTJidE4lMmZXejMlMmZSNURnQzlMemN2dWphcE9jM0NLSWE5ZDZ5cXJnT0d0SUtENFJkTk9yektPSmclM2QlM2QmRXhwaXJlcz0xNzU1MjAzNjQ5"/></head>
+<body>
+    <header class="medieval-header">
+        <div class="header-content">
+            <img src="icons/orc-logo-192.png" alt="Logo Alerte Orc" class="header-logo">
+            <div class="title-section">
+                <h1 class="app-title">🏰 Alerte Orc France</h1>
+                <p class="app-subtitle">⚔️ Garde de la Terre du Milieu ⚔️</p>
+            </div>
+        </div>
+
+        <div class="alert-banner">
+            <span class="flame-icon">🔥</span>
+            <span class="alert-text">
+                <span id="activeThreats">0</span> menaces actives en Terre du Milieu
+            </span>
+            <span class="flame-icon">🔥</span>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <!-- Carte de signalement -->
+        <section class="map-section">
+            <div class="section-header">
+                <h2>🗺️ Carte de la Terre du Milieu - France</h2>
+            </div>
+            <div class="map-container">
+                <div id="map"></div>
+                <div class="map-controls">
+                    <button id="centerBtn" class="control-btn" title="Ma position">📍</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panneau de signalement -->
+        <section class="report-section">
+            <div class="section-header">
+                <h2>⚠️ Signaler une Menace</h2>
+            </div>
+
+            <div class="threat-buttons">
+                <button class="threat-btn threat-btn--groupe" data-type="groupe">
+                    <span class="threat-icon">🧌👥</span>
+                    <div class="threat-content">
+                        <span class="threat-label">Bande d'Orcs</span>
+                        <span class="threat-desc">Plusieurs Orcs en formation - Danger mortel!</span>
+                    </div>
+                </button>
+
+                <button class="threat-btn threat-btn--solitaire" data-type="solitaire">
+                    <span class="threat-icon">🧌</span>
+                    <div class="threat-content">
+                        <span class="threat-label">Orc Solitaire</span>
+                        <span class="threat-desc">Orc isolé - Vigilance requise</span>
+                    </div>
+                </button>
+
+                <button class="threat-btn threat-btn--pillard" data-type="pillard">
+                    <span class="threat-icon">🧌⚔️</span>
+                    <div class="threat-content">
+                        <span class="threat-label">Orc Pillard</span>
+                        <span class="threat-desc">Orc armé en maraude - Très dangereux</span>
+                    </div>
+                </button>
+
+                <button class="threat-btn threat-btn--lembas" data-type="lembas">
+                    <span class="threat-icon">🍪💊</span>
+                    <div class="threat-content">
+                        <span class="threat-label">Planque de Lembas Suspecte</span>
+                        <span class="threat-desc">Point de deal de douceurs douteuses</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Légende -->
+        <div class="map-legend">
+            <h3>🗝️ Légende</h3>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="legend-icon" style="color: #8B0000;">🧌👥</span>
+                    <span>Bande d'Orcs</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="color: #2F4F2F;">🧌</span>
+                    <span>Orc Solitaire</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="color: #B8860B;">🧌⚔️</span>
+                    <span>Orc Pillard</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-icon" style="color: #3B82F6;">🍪💊</span>
+                    <span>Planque Lembas</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-line"></span>
+                    <span>Trajet d'une bande</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de confirmation -->
+    <div id="confirmModal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Confirmer l'Avis de Danger</h3>
+            <div class="modal-body">
+                <div class="threat-preview">
+                    <span id="modalThreatIcon"></span>
+                    <div>
+                        <strong id="modalThreatName"></strong>
+                        <span id="modalThreatDesc"></span>
+                    </div>
+                </div>
+                <textarea id="commentInput" placeholder="Commentaire facultatif..."></textarea>
+            </div>
+            <div class="modal-actions">
+                <button id="confirmBtn" class="confirm-btn">Confirmer l'Avis</button>
+                <button id="cancelBtn" class="cancel-btn">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Alerte Orc France - Application PWA communautaire</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+    <script>
+        // Enregistrement du Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./service-worker.js')
+                    .then(reg => console.log('Service Worker enregistré'))
+                    .catch(err => console.log('Erreur Service Worker'));
+            });
+        }
+    </script>
+</body>
+</html>
